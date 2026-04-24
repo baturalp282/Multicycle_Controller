@@ -9,8 +9,8 @@ module aludec(input logic opb5,
 
     always_comb
         case(ALUOp)
-            2'b00: ALUControl = 3'b010; // addition (Fetch, MemAdr için .tv bunu bekliyor)
-            2'b01: ALUControl = 3'b110; // subtraction (BEQ için .tv bunu bekliyor)
+            2'b00: ALUControl = 3'b010; // addition 
+            2'b01: ALUControl = 3'b110; // subtraction 
             default: case(funct3) // R-type or I-type ALU
                         3'b000: if (RtypeSub)
                                     ALUControl = 3'b110; // sub
